@@ -1,4 +1,4 @@
-package io.github.vashninadar;
+package io.github.VashniW;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 

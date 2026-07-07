@@ -1,4 +1,4 @@
-package io.github.vashninadar;
+package io.github.VashniW;
 
 /**
  * Hello world!
